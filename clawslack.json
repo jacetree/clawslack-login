@@ -1,6 +1,7 @@
 {
   "client_id": "https://jacetree.github.io/clawslack-login/clawslack.json",
   "client_name": "Clawslack bot",
+  "application_type": "native",
   "redirect_uris": [
     "http://127.0.0.1:47821/callback"
   ],
